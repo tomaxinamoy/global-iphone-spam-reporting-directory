@@ -2,7 +2,7 @@
 
 A curated, source-linked reference table covering **39 regional locales** — official telecom regulators, scam reporting channels, iOS Call Screening availability, and localized troubleshooting guides reviewed on **December 20, 2026**.
 
-> **CSV download:** [`39-country-ios-spam-calling-dataset.csv`](39-country-ios-spam-calling-dataset.csv)
+> **CSV download:** [`39-country-ios-spam-calling-dataset.csv`](39-country-ios-spam-calling-dataset.csv) · **DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25446217.svg)](https://doi.org/10.5281/zenodo.25446217) · **Mirrors:** [Kaggle](https://www.kaggle.com/datasets/spamveto/global-iphone-spam-and-fraud-reporting-directory) · [Hugging Face](https://huggingface.co/datasets/spamveto/global-iphone-spam-reporting-directory)
 > **Maintained alongside:** [SpamVeto Guides](https://www.spamveto.com/articles/) (open guides; no account required) · [SpamVeto on the App Store](https://apps.apple.com/app/id6811833735).
 
 | Locale | Guides | Official Refs | Call Screening Guide | Fraud Verification Guide | Spam Reporting Guide | Sample Official Sources |
