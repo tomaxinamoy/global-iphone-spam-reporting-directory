@@ -5,8 +5,9 @@ type: dataset
 authors:
   - name: "SpamVeto / Xiamen Dehui Chengzhen Network Technology Co., Ltd."
     website: "https://www.spamveto.com/"
-version: "1.0.0"
+version: "1.0.2"
 date-released: "2026-12-20"
+doi: "10.5281/zenodo.25446705"
 license: CC-BY-4.0
 url: "https://www.spamveto.com/articles/"
 repository-code: "https://github.com/tomaxinamoy/global-iphone-spam-reporting-directory"
