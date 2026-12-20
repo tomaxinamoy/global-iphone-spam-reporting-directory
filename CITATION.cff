@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Global iPhone Spam Call & Fraud Reporting Directory (39 Locales)"
+message: "If you reference this dataset or localized regulatory summary, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "SpamVeto / Xiamen Dehui Chengzhen Network Technology Co., Ltd."
+    website: "https://www.spamveto.com/"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+url: "https://www.spamveto.com/articles/"
+repository-code: "https://github.com/tomaxinamoy/global-iphone-spam-reporting-directory"
+abstract: >-
+  Verified directory of telecom regulators, Do Not Call registries, spam SMS
+  shortcodes, fraud hotlines, and Apple iOS 26/27 Call Screening availability
+  across 39 regional locales.
+keywords:
+  - iphone
+  - ios
+  - call-screening
+  - spam-blocker
+  - anti-spoofing
+  - telecom-regulation
+  - open-data
